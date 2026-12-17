@@ -117,10 +117,6 @@ Me chamo Julio Cesar Ribeiro, sou apaixonado por programação e atualmente esto
 <br/>
 
 ### 📊 Estatísticas
-![Minhas estatísticas do GitHub](https://github-stats-extended.vercel.app/api?username=juliocesarribeiro&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br)
-
-![Linguagens mais usadas](https://github-stats-extended.vercel.app/api/top-langs/?username=juliocesarribeiro&layout=compact&theme=tokyonight&locale=pt-br)
-
 <p align="center">
   <img height="165" alt="Estatísticas do GitHub" src="https://github-stats-extended.vercel.app/api?username=juliocesarribeiro&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br&hide_rank=true&hide=stars,prs,issues,contribs" />
   <img height="165" alt="Linguagens mais usadas" src="https://github-stats-extended.vercel.app/api/top-langs/?username=juliocesarribeiro&layout=compact&theme=tokyonight&locale=pt-br&hide=starlark,objective-c" />
