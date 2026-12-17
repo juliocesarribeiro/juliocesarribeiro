@@ -122,8 +122,7 @@ Me chamo Julio Cesar Ribeiro, sou apaixonado por programação e atualmente esto
   <img 
     align="left" 
     alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
+    height="200"
     src="https://github-readme-stats.vercel.app/api?username=juliocesarribeiro&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
   />
 
@@ -131,7 +130,7 @@ Me chamo Julio Cesar Ribeiro, sou apaixonado por programação e atualmente esto
       align="left" 
       alt="GitHub Stats" 
       height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=juliocesarribeiro&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=juliocesarribeiro&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=100" 
   />
 
 </p>
