@@ -117,12 +117,6 @@ Me chamo Julio Cesar Ribeiro, sou apaixonado por programação e atualmente esto
 <br/>
 
 ### 📊 Estatísticas
-<p align="left">
-  <img height="165" alt="Estatísticas do GitHub" src="https://github-stats-extended.vercel.app/api?username=juliocesarribeiro&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br&hide_rank=true&hide=stars,prs,issues,contribs" />
+![Minhas estatísticas do GitHub](https://github-stats-extended.vercel.app/api?username=juliocesarribeiro&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br)
   <img height="165" alt="Linguagens mais usadas" src="https://github-stats-extended.vercel.app/api/top-langs/?username=juliocesarribeiro&layout=compact&theme=tokyonight&locale=pt-br&hide=starlark,objective-c" />
 </p>
-
-### [Ignite Teams](https://github.com/juliocesarribeiro/igniteteams)
-<img src="[URL_DO_PRINT]" alt="Tela de turmas do Ignite Teams" width="220" />
-App para organizar turmas e separar jogadores em times, com dados salvos no dispositivo. Projeto de estudo do Ignite, da Rocketseat.
-**Stack:** React Native, Expo, TypeScript, Styled Components, React Navigation, AsyncStorage
